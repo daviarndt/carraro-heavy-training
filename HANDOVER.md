@@ -116,7 +116,7 @@ O conteúdo (textos, exercícios, metas de cardio) segue a **especificação fin
 - Bloco TEMP comentado já tem `data-i18n` — ao reativar os campos, a tradução funciona.
 
 ## 7. Integrações e entrega
-- **WhatsApp:** constante `WHATSAPP_NUMBER` em `form.js` (formato internacional, só dígitos). **Atualmente é o número do próprio Renan** (`5543996903949` = +55 43 99690-3949); a intenção é passar para o número da **closer** (vendas) mais adiante. O CTA abre o WhatsApp com uma **mensagem curta** de interesse ("Oi, meu nome é {nome}! ..."), sem as respostas.
+- **WhatsApp:** constante `WHATSAPP_NUMBER` em `form.js` (formato internacional, só dígitos). É o número da **closer** (`5543984253912` = +55 43 98425-3912). O CTA abre o WhatsApp com uma **mensagem curta** de interesse ("Oi, meu nome é {nome}! ..."), sem as respostas.
 - **E-mail (EmailJS):** **ligado** (`EMAIL_ENABLED = true`). Ao concluir, envia o lead (contato + respostas + diagnóstico) por e-mail. IDs no `form.js` (`EMAILJS_PUBLIC_KEY`, `EMAILJS_SERVICE_ID`, `EMAILJS_TEMPLATE_ID`). Destinatários (To/Cc) são **fixos no template do EmailJS** (não no cliente). Tem **resiliência**: retry com backoff (3x) + fila local em `localStorage` que reenvia numa próxima visita (`flushPending`).
   - Segurança configurada no painel EmailJS: Allowed Origins = domínio de produção (por isso o envio **só funciona no site publicado**, não em localhost), captcha, rate limit.
   - No template use `{{conteudo}}` (bloco com tudo) e/ou `{{nome}}`,`{{email}}`,`{{whatsapp}}`,`{{instagram}}`,`{{diagnostico}}` etc.
