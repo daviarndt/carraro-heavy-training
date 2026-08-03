@@ -4,7 +4,7 @@
 
 // WhatsApp que recebe o contato do CTA — formato internacional, só dígitos.
 // Número da closer (+55 43 98425-3912).
-const WHATSAPP_NUMBER = "5543984253912";
+const WHATSAPP_NUMBER = "5543996903949";
 
 // Tradução (i18n.js carrega antes deste arquivo)
 const t = (key, vars) => (window.i18n ? window.i18n.t(key, vars) : key);
