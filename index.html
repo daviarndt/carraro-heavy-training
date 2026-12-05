@@ -27,9 +27,9 @@
     <div class="nav__right">
       <div class="lang-switch">
         <button type="button" class="lang-switch__btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Idioma / Language">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
           <span class="lang-switch__code">PT</span>
-          <svg class="lang-switch__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          <svg class="lang-switch__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
         </button>
         <ul class="lang-switch__menu" role="listbox">
           <li><button type="button" data-lang="pt" role="option">PT — Português</button></li>
@@ -43,54 +43,83 @@
   <!-- HERO -->
   <section class="hero">
     <div class="container hero__inner">
-      <span class="hero__eyebrow" data-i18n="hero_eyebrow">Treinamento feminino</span>
-      <h1 class="hero__title" data-i18n="hero_title">Descubra o que<br>está <em>travando</em><br>a sua evolução</h1>
-      <p class="hero__sub" data-i18n="hero_sub">
-        Responda algumas perguntas e receba um <strong>diagnóstico gratuito</strong> do seu
-        treino — com o principal ponto a ajustar e uma recomendação prática pra começar.
-      </p>
-      <div class="hero__cta-row">
-        <a href="avaliacao.html" class="btn btn--primary btn--lg" data-i18n="hero_cta">Fazer meu diagnóstico</a>
-        <span class="hero__note" data-i18n="hero_note">Leva ~3 minutos · grátis e sem compromisso</span>
+      <div class="hero__copy">
+        <span class="hero__eyebrow" data-i18n="hero_eyebrow">Treinamento feminino</span>
+        <h1 class="hero__title" data-i18n="hero_title">Descubra o que<br>está <em>travando</em><br>a sua evolução</h1>
+        <p class="hero__sub" data-i18n="hero_sub">
+          Responda algumas perguntas e receba um <strong>diagnóstico gratuito</strong> do seu
+          treino, com o principal ponto a ajustar e uma recomendação prática pra começar.
+        </p>
+        <div class="hero__cta-row">
+          <a href="avaliacao.html" class="btn btn--primary btn--lg" data-i18n="hero_cta">Fazer meu diagnóstico</a>
+          <span class="hero__note" data-i18n="hero_note">Cerca de 3 minutos · gratuito e sem compromisso</span>
+        </div>
       </div>
+
+      <!-- Prévia do resultado: textos reais do diagnóstico "Estímulo insuficiente" -->
+      <aside class="preview" aria-label="Exemplo de diagnóstico">
+        <div class="preview__head">
+          <span class="preview__label" data-i18n="pv_label">Exemplo de diagnóstico</span>
+          <span data-i18n="q1_o1">Hipertrofia e definição</span>
+        </div>
+        <p class="preview__title" data-i18n="pv_title">Estímulo insuficiente</p>
+        <div class="preview__body">
+          <img class="preview__photo" src="assets/img/photos_diagnosticos/estimulo_insuficiente.jpeg" alt="Aluna do Renan Carraro, antes e depois" width="160" height="160" />
+          <div>
+            <p class="preview__sub" data-i18n="pv_sub">O que recomendamos</p>
+            <p class="preview__lead" data-i18n="pv_lead">Aumente gradualmente a frequência semanal e distribua melhor o volume de treino.</p>
+          </div>
+        </div>
+        <ol class="week">
+          <li><span class="week__day" data-i18n="pv_d1">Seg</span><span class="week__work">Upper</span></li>
+          <li><span class="week__day" data-i18n="pv_d2">Ter</span><span class="week__work">Lower</span></li>
+          <li class="is-cardio"><span class="week__day" data-i18n="pv_d3">Qua</span><span class="week__work">Cardio</span></li>
+          <li><span class="week__day" data-i18n="pv_d4">Qui</span><span class="week__work">Upper</span></li>
+          <li><span class="week__day" data-i18n="pv_d5">Sex</span><span class="week__work">Lower</span></li>
+        </ol>
+        <div class="preview__foot">
+          <span data-i18n="pv_vol_label">Volume sugerido</span>
+          <span class="mono" data-i18n="pv_vol">10–15 séries / grupo / semana</span>
+        </div>
+      </aside>
     </div>
   </section>
 
   <!-- HOW IT WORKS -->
   <section class="section steps">
     <div class="container">
-      <div class="head reveal">
+      <div class="head">
         <p class="head__kicker" data-i18n="steps_kicker">Como funciona</p>
         <h2 class="head__title" data-i18n="steps_title">Do primeiro contato ao treino</h2>
       </div>
-      <div class="steps__grid">
-        <div class="step reveal">
-          <div class="step__num">01</div>
+      <ol class="steps__grid">
+        <li class="step">
+          <p class="step__num"><b>01</b> / 03</p>
           <h3 class="step__title" data-i18n="step1_title">Você responde</h3>
           <p class="step__txt" data-i18n="step1_txt">Responde algumas perguntas sobre seu treino, sua rotina e seus resultados. Leva poucos minutos.</p>
-        </div>
-        <div class="step reveal">
-          <div class="step__num">02</div>
+        </li>
+        <li class="step">
+          <p class="step__num"><b>02</b> / 03</p>
           <h3 class="step__title" data-i18n="step2_title">Recebe o diagnóstico</h3>
           <p class="step__txt" data-i18n="step2_txt">Na hora, você vê o principal ponto a ajustar no seu treino e uma recomendação prática pra começar.</p>
-        </div>
-        <div class="step reveal">
-          <div class="step__num">03</div>
+        </li>
+        <li class="step">
+          <p class="step__num"><b>03</b> / 03</p>
           <h3 class="step__title" data-i18n="step3_title">Análise personalizada</h3>
-          <p class="step__txt" data-i18n="step3_txt">Quer ir além? Recebo suas respostas no WhatsApp e te envio uma análise sob medida — presencial ou online.</p>
-        </div>
-      </div>
+          <p class="step__txt" data-i18n="step3_txt">Quer ir além? Recebo suas respostas no WhatsApp e te envio uma análise sob medida, presencial ou online.</p>
+        </li>
+      </ol>
     </div>
   </section>
 
   <!-- FINAL CTA -->
   <section class="section cta-final" id="comecar">
     <div class="container">
-      <h2 class="cta-final__title reveal" data-i18n="ctaf_title">Bora começar?</h2>
-      <p class="cta-final__sub reveal" data-i18n="ctaf_sub">
+      <h2 class="cta-final__title" data-i18n="ctaf_title">Bora começar?</h2>
+      <p class="cta-final__sub" data-i18n="ctaf_sub">
         Faça seu diagnóstico gratuito agora. É o primeiro passo pro seu treino personalizado.
       </p>
-      <a href="avaliacao.html" class="btn btn--primary btn--lg reveal" data-i18n="hero_cta">Fazer meu diagnóstico</a>
+      <a href="avaliacao.html" class="btn btn--primary btn--lg" data-i18n="hero_cta">Fazer meu diagnóstico</a>
     </div>
   </section>
 
